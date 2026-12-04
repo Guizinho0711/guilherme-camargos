@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#08090b" />
+  <title>Guilherme Camargos · Portfólio</title>
+  <meta name="description" content="Projetos, ideias e código de Guilherme Camargos: sites, sistemas e agentes de IA." />
+  <link rel="stylesheet" href="./estilo.css" />
+</head>
+<body>
+  <!-- fundo vivo -->
+  <div class="fundo" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+    <div class="grao"></div>
+  </div>
+
+  <!-- abertura: placa de vidro que sobe -->
+  <div id="abertura" class="abertura" role="button" tabindex="0" aria-label="Abrir portfólio">
+    <div class="placa" id="placa">
+      <div class="reflexo"></div>
+      <div class="placa-conteudo">
+        <span class="placa-pill"><i></i>Portfólio · 2026</span>
+        <p class="gravado" id="gravado"></p>
+        <p class="placa-sub">Desenvolvedor · Ciência da Computação · Automação com IA</p>
+      </div>
+      <div class="puxador"><span class="alca"></span><small>deslize ou toque para abrir</small></div>
+      <div class="aresta"></div>
+    </div>
+  </div>
+
+  <nav class="nav vidro" id="nav">
+    <a href="#inicio" class="logo">GC</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#codigo">Código</a>
+    <a href="#formacao">Formação</a>
+    <a href="#ideias">Ideias</a>
+    <a href="#trajetoria">Trajetória</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <main>
+    <!-- hero -->
+    <section id="inicio" class="hero">
+      <p class="sobre-titulo"><span class="disponivel"><i></i>Disponível para projetos</span><span id="papel"></span></p>
+      <h1 class="nome" id="nome"></h1>
+      <p class="frase" id="frase"></p>
+      <div class="hero-acoes">
+        <a href="#projetos" class="btn acento">Ver projetos</a>
+        <a href="#contato" class="btn vidro fantasma">Fale comigo</a>
+      </div>
+      <div class="numeros" id="numeros"></div>
+    </section>
+
+    <div class="faixa-tec" aria-hidden="true"><div class="trilho-tec" id="trilho-tec"></div></div>
+
+    <!-- projetos -->
+    <section id="projetos" class="secao">
+      <header class="cabeca">
+        <h2>Projetos</h2>
+        <p class="sutil">Toque num card para ver os detalhes. O status vem ao vivo do meu painel.</p>
+      </header>
+      <div class="filtros vidro" id="filtros"></div>
+      <div class="grade-projetos" id="grade-projetos"></div>
+    </section>
+
+    <!-- código -->
+    <section id="codigo" class="secao">
+      <header class="cabeca">
+        <h2>Base de programação</h2>
+        <p class="sutil" id="codigo-sub"></p>
+      </header>
+      <div class="codigo-grade">
+        <div class="vidro cartao">
+          <div class="rosca-wrap">
+            <svg viewBox="0 0 200 200" class="rosca" id="rosca" role="img" aria-label="Linhas de código por linguagem"></svg>
+            <div class="rosca-centro"><strong id="rosca-total">0</strong><span id="rosca-rotulo">linhas</span></div>
+          </div>
+          <div class="chips" id="filtro-repo"></div>
+        </div>
+        <div class="vidro cartao">
+          <h3>Por linguagem</h3>
+          <div id="barras-ling" class="barras"></div>
+        </div>
+      </div>
+      <div class="vidro cartao">
+        <h3>Ferramentas que já usei nos projetos</h3>
+        <div id="stack" class="stack"></div>
+      </div>
+    </section>
+
+    <!-- formação -->
+    <section id="formacao" class="secao">
+      <header class="cabeca">
+        <h2>Formação</h2>
+        <p class="sutil">O que estudo e onde cada matéria virou projeto.</p>
+      </header>
+      <div class="formacao-grade">
+        <article class="vidro curso-principal" id="curso-principal"></article>
+        <div class="disciplinas" id="disciplinas"></div>
+      </div>
+      <h3 class="subtitulo">Cursos e estudos por conta própria</h3>
+      <div class="grade-cursos" id="cursos"></div>
+    </section>
+
+    <!-- ideias -->
+    <section id="ideias" class="secao">
+      <header class="cabeca">
+        <h2>Ideias em andamento</h2>
+        <p class="sutil">O que está saindo do papel. Toque pra virar o card.</p>
+      </header>
+      <div class="grade-ideias" id="grade-ideias"></div>
+    </section>
+
+    <!-- trajetória -->
+    <section id="trajetoria" class="secao">
+      <header class="cabeca"><h2>Trajetória</h2></header>
+      <ol class="linha" id="linha"></ol>
+    </section>
+
+    <section id="contato" class="secao">
+      <div class="rodape rodape-grande vidro">
+        <div>
+          <h2>Vamos criar <em>algo</em> juntos?</h2>
+          <p class="sutil">Sites, sistemas e automações com IA. Me chama.</p>
+        </div>
+        <div class="contato" id="contatos"></div>
+      </div>
+      <p class="sutil" style="text-align:center;font-size:.85rem;margin-top:26px"><span id="rodape-nome"></span> · feito à mão, hospedado no Cloudflare</p>
+    </section>
+  </main>
+
+  <dialog id="detalhe" class="detalhe vidro"></dialog>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
